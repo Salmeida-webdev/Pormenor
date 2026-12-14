@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#191321" />
+    <meta name="description" content="Pormenor conecta métricas, sinais técnicos e resposta a incidentes em uma visão clara da operação." />
+    <title>Pormenor — Observabilidade de aplicações</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/public.css" />
+    <script defer src="/public.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <div class="site-page">
+      <header class="site-header">
+        <a class="brand-link" href="/" aria-label="Pormenor — início">
+          <img src="/assets/pormenor-logo.png" alt="Pormenor" width="180" height="37" />
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+        <nav class="site-nav" id="primary-nav" aria-label="Navegação principal">
+          <a href="#produto">O produto</a>
+          <a href="#recursos">Recursos</a>
+          <a href="#fluxo">Resposta a incidentes</a>
+          <a href="#duvidas">Dúvidas</a>
+          <a class="nav-cta" href="/login.html">Acessar plataforma</a>
+        </nav>
+      </header>
+
+      <main id="conteudo">
+        <section class="hero section-wrap" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-mark"></span> OBSERVABILIDADE DE APLICAÇÕES</p>
+            <h1 id="hero-title">Leia o sinal. <em>Conduza a resposta.</em></h1>
+            <p class="hero-lead">O Pormenor conecta métricas, eventos técnicos e incidentes para que sua equipe perceba mudanças, avalie o impacto e responda com contexto.</p>
+            <div class="hero-actions">
+              <a class="button-primary" href="/login.html">Entrar na plataforma</a>
+              <a class="button-secondary" href="#produto">Conhecer o produto</a>
+            </div>
+            <div class="hero-assurances" aria-label="Principais capacidades">
+              <span><i>✓</i> Indicadores por período</span>
+              <span><i>✓</i> Alertas por limite</span>
+              <span><i>✓</i> Histórico de resposta</span>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <img src="/assets/landing-operations.webp" alt="Três profissionais de tecnologia analisam juntos um notebook em uma sala de trabalho iluminada." fetchpriority="high" />
+            <div class="signal-card">
+              <div class="signal-card-top"><span class="signal-indicator"></span><span>Sinal em análise</span><time>agora</time></div>
+              <strong>Latência acima do limite</strong>
+              <div class="signal-card-meta"><span>API de pedidos</span><b>1.240 ms</b></div>
+              <div class="signal-progress"><span></span></div>
+            </div>
+            <div class="availability-card">
+              <span class="card-overline">DISPONIBILIDADE</span>
+              <strong>99,94%</strong>
+              <span class="availability-trend"><i aria-hidden="true">↗</i> janela selecionada</span>
+            </div>
+            <div class="visual-caption"><span class="caption-mark">P</span><span>Um sinal claro. Uma resposta acompanhável.</span></div>
+          </div>
+        </section>
+
+        <section class="signal-strip" aria-label="Indicadores acompanhados">
+          <div><span class="strip-symbol">◎</span><span><b>Disponibilidade</b><small>Estado e metas por serviço</small></span></div>
+          <div><span class="strip-symbol">⌁</span><span><b>Latência</b><small>Tempo de resposta e tendência</small></span></div>
+          <div><span class="strip-symbol">!</span><span><b>Erros</b><small>Taxa, gravidade e limites</small></span></div>
+          <div><span class="strip-symbol">↗</span><span><b>Requisições</b><small>Volume na janela escolhida</small></span></div>
+        </section>
+
+        <section class="section-wrap product-section" id="produto" aria-labelledby="product-title">
+          <div class="section-heading">
+            <p class="eyebrow">A VISÃO QUE FALTAVA</p>
+            <h2 id="product-title">Métricas ganham valor quando mostram <em>o que aconteceu e o que fazer.</em></h2>
+            <p>Em uma única central, acompanhe a saúde dos serviços, encontre desvios e mantenha cada decisão ligada ao evento que a motivou.</p>
+          </div>
+          <div class="product-grid">
+            <article class="product-card product-card-large">
+              <div class="product-card-copy"><span class="feature-index">LEITURA</span><h3>Entenda a saúde sem perder o contexto</h3><p>Compare disponibilidade, latência, erros e volume de requisições no mesmo período. Veja tendências antes de decidir onde investigar.</p></div>
+              <div class="mini-chart" aria-label="Gráfico ilustrativo de disponibilidade e latência">
+                <div class="chart-y-labels"><span>100%</span><span>96%</span><span>92%</span></div>
+                <div class="chart-lines"><i></i><i></i><i></i><svg viewBox="0 0 330 116" preserveAspectRatio="none" aria-hidden="true"><path d="M0 27 C22 22 31 30 48 25 S75 22 92 30 S119 37 138 30 S170 25 187 42 S213 69 232 63 S256 43 275 45 S307 33 330 29"></path><path d="M0 72 C22 68 32 83 50 77 S78 51 96 61 S123 72 141 63 S170 53 187 67 S211 91 231 77 S255 80 275 71 S308 78 330 62"></path></svg></div>
+                <div class="chart-legend"><span><i class="legend-violet"></i>Disponibilidade</span><span><i class="legend-gray"></i>Latência</span><small>últimas janelas</small></div>
+              </div>
+            </article>
+            <article class="product-card threshold-card">
+              <span class="feature-index">LIMIARES</span><div class="threshold-icon">↗</div><h3>Defina o que merece atenção</h3><p>Configure limite de latência, taxa de erro e meta de disponibilidade para cada serviço.</p>
+              <div class="threshold-meter"><span>Latência</span><b>500 ms</b><i><u style="width:68%"></u></i></div>
+              <div class="threshold-meter"><span>Taxa de erros</span><b>1,0%</b><i><u style="width:34%"></u></i></div>
+            </article>
+            <article class="product-card response-card">
+              <span class="feature-index">RESPOSTA</span><div class="response-icon">✓</div><h3>Leve o evento até a resolução</h3><p>Abra um incidente a partir de um sinal, atribua prioridade e responsável e registre cada atualização.</p>
+              <div class="response-history"><span class="history-check">✓</span><span><b>Incidente reconhecido</b><small>Responsável definido · há 4 min</small></span><span class="history-arrow">→</span></div>
+              <div class="response-history"><span class="history-dot"></span><span><b>Próxima ação registrada</b><small>Histórico preservado no incidente</small></span></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="dark-section" id="recursos" aria-labelledby="resources-title">
+          <div class="section-wrap dark-inner">
+            <div class="section-heading dark-heading">
+              <p class="eyebrow">RECURSOS DA CENTRAL</p>
+              <h2 id="resources-title">Do catálogo ao histórico, cada parte da operação tem seu lugar.</h2>
+              <p>Organize a informação para chegar mais rápido ao serviço, ao sinal e à pessoa que pode agir.</p>
+            </div>
+            <div class="resource-grid">
+              <article class="resource-card"><span class="resource-icon icon-orbit">⌘</span><h3>Serviços organizados</h3><p>Cadastre ambiente, criticidade, responsável e descrição para cada aplicação.</p></article>
+              <article class="resource-card"><span class="resource-icon icon-bars"><i></i><i></i><i></i></span><h3>Indicadores por período</h3><p>Leia disponibilidade, latência, erros e requisições em janelas de 24 horas, 7 dias ou 30 dias.</p></article>
+              <article class="resource-card"><span class="resource-icon icon-signal">≋</span><h3>Linha do tempo</h3><p>Consulte mudanças de estado, limites ultrapassados e eventos recentes em ordem cronológica.</p></article>
+              <article class="resource-card"><span class="resource-icon icon-target">◎</span><h3>Metas de disponibilidade</h3><p>Compare o resultado do período com o SLO definido para cada serviço.</p></article>
+              <article class="resource-card"><span class="resource-icon icon-pulse">⌁</span><h3>Cenários operacionais</h3><p>Gere operação normal, degradação ou falha e acompanhe a mudança nos indicadores.</p></article>
+              <article class="resource-card"><span class="resource-icon icon-history">↺</span><h3>Histórico de incidentes</h3><p>Reconheça, atribua, atualize e encerre registros sem perder as ações anteriores.</p></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-wrap workflow-section" id="fluxo" aria-labelledby="workflow-title">
+          <div class="section-heading">
+            <p class="eyebrow">RESPOSTA COM CONTEXTO</p>
+            <h2 id="workflow-title">Da primeira mudança ao encerramento, <em>o caminho fica visível.</em></h2>
+            <p>O evento não termina no alerta. Ele pode iniciar um fluxo de resposta com responsável, prioridade e histórico.</p>
+          </div>
+          <div class="workflow">
+            <article class="workflow-step"><span class="step-number">01</span><div class="step-symbol step-metric">⌁</div><h3>Perceba o sinal</h3><p>Uma métrica ultrapassa o limite configurado ou o estado do serviço muda.</p></article>
+            <span class="workflow-connector" aria-hidden="true">→</span>
+            <article class="workflow-step"><span class="step-number">02</span><div class="step-symbol step-event">≋</div><h3>Investigue o evento</h3><p>Consulte serviço, ambiente, gravidade, horário e valores da janela.</p></article>
+            <span class="workflow-connector" aria-hidden="true">→</span>
+            <article class="workflow-step"><span class="step-number">03</span><div class="step-symbol step-incident">!</div><h3>Abra o incidente</h3><p>Defina prioridade e responsável e registre o reconhecimento da equipe.</p></article>
+            <span class="workflow-connector" aria-hidden="true">→</span>
+            <article class="workflow-step"><span class="step-number">04</span><div class="step-symbol step-resolve">✓</div><h3>Atualize e encerre</h3><p>Adicione notas, acompanhe ações e preserve o histórico da resolução.</p></article>
+          </div>
+        </section>
+
+        <section class="section-wrap slo-section" aria-labelledby="slo-title">
+          <div class="slo-copy">
+            <p class="eyebrow">CONFIABILIDADE AO LONGO DO TEMPO</p>
+            <h2 id="slo-title">Disponibilidade deixa de ser um número solto.</h2>
+            <p>O Pormenor calcula a disponibilidade conforme as janelas do período escolhido e compara o resultado com a meta de cada serviço. Assim, a equipe percebe quando uma falha compromete o objetivo.</p>
+            <ul class="check-list">
+              <li><span>✓</span> Meta individual por serviço</li>
+              <li><span>✓</span> Comparação por período</li>
+              <li><span>✓</span> Tendência ligada aos eventos</li>
+            </ul>
+            <a class="text-link" href="/login.html">Ver metas de disponibilidade</a>
+          </div>
+          <div class="slo-visual">
+            <div class="slo-visual-head"><span>VISÃO DO PERÍODO</span><span class="range-chip">7 dias <i aria-hidden="true">⌄</i></span></div>
+            <div class="slo-ring"><svg viewBox="0 0 180 180" aria-hidden="true"><circle class="ring-bg" cx="90" cy="90" r="72"></circle><circle class="ring-value" cx="90" cy="90" r="72"></circle></svg><div><strong>99,92%</strong><span>disponibilidade</span></div></div>
+            <div class="slo-target"><span>Meta configurada</span><b>99,90%</b><span class="target-state"><i></i> dentro do alvo</span></div>
+            <div class="slo-bars"><div><span>Pedidos</span><i><b style="width:92%"></b></i><strong>99,94%</strong></div><div><span>Catálogo</span><i><b style="width:78%"></b></i><strong>99,89%</strong></div><div><span>Eventos</span><i><b style="width:88%"></b></i><strong>99,91%</strong></div></div>
+          </div>
+        </section>
+
+        <section class="section-wrap audience-section" aria-labelledby="audience-title">
+          <div class="audience-heading"><div><p class="eyebrow">UMA OPERAÇÃO COMPARTILHADA</p><h2 id="audience-title">Informação útil para quem constrói, acompanha e decide.</h2></div><p>Uma leitura comum reduz o tempo entre perceber um problema e coordenar o próximo passo.</p></div>
+          <div class="audience-grid">
+            <article><span class="audience-number" aria-hidden="true">⌘</span><h3>Engenharia</h3><p>Relaciona o comportamento das métricas às mudanças de estado e aos limites do serviço.</p></article>
+            <article><span class="audience-number" aria-hidden="true">≋</span><h3>Operações</h3><p>Prioriza eventos por gravidade, ambiente e criticidade e acompanha incidentes ativos.</p></article>
+            <article><span class="audience-number" aria-hidden="true">◎</span><h3>Liderança de produto</h3><p>Acompanha metas de disponibilidade e tendências sem perder a visão do serviço.</p></article>
+          </div>
+        </section>
+
+        <section class="section-wrap faq-section" id="duvidas" aria-labelledby="faq-title">
+          <div class="faq-heading"><p class="eyebrow">PERGUNTAS FREQUENTES</p><h2 id="faq-title">Um pouco mais sobre o Pormenor.</h2><p>As respostas explicam como os indicadores e os registros se conectam.</p></div>
+          <div class="faq-list">
+            <details><summary>Quais sinais aparecem no painel?<span aria-hidden="true">＋</span></summary><p>Disponibilidade, latência, taxa de erros e volume de requisições, com tendências para o período selecionado.</p></details>
+            <details><summary>Como os limites geram atenção?<span aria-hidden="true">＋</span></summary><p>Cada serviço pode ter um limite de latência, um limite de erros e uma meta de disponibilidade. Quando uma janela ultrapassa esses valores, o evento aparece com sua gravidade.</p></details>
+            <details><summary>O que fica registrado em um incidente?<span aria-hidden="true">＋</span></summary><p>O evento de origem, a prioridade, a pessoa responsável, o status e as ações de reconhecimento, atualização, atribuição e encerramento.</p></details>
+            <details><summary>Quais filtros estão disponíveis?<span aria-hidden="true">＋</span></summary><p>Serviço, ambiente, gravidade e período. A seleção atualiza os indicadores, os eventos e a leitura do histórico.</p></details>
+            <details><summary>Como são calculadas as metas de disponibilidade?<span aria-hidden="true">＋</span></summary><p>O resultado do período considera a disponibilidade registrada em cada janela e o tempo que ela representa; depois, é comparado ao SLO do serviço.</p></details>
+          </div>
+        </section>
+
+        <section class="closing-section">
+            <div class="closing-inner"><div><p class="eyebrow">PORMENOR</p><h2>Veja os sinais. Conecte os fatos. Acompanhe a resposta.</h2><p>Explore uma central construída para tornar a operação mais compreensível do começo ao fim.</p></div><a class="button-light" href="/login.html">Acessar plataforma</a></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p class="footer-note">Ambiente de demonstração: serviços, métricas, cenários e acessos são fictícios; esta aplicação não monitora sistemas reais.</p>
+        <p class="footer-credit">Desenvolvido por <b>LMX Soluções Digitais/Segundo Almeida</b></p>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR" data-requires-auth="true">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#21232c" />
+    <meta name="description" content="Pormenor — observabilidade de aplicações e resposta a incidentes." />
+    <title>Pormenor — Painel de observabilidade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/app.css" />
+    <script src="/auth.js"></script>
+    <script defer src="/config.js"></script>
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="Navegação principal">
+        <a class="brand" href="/" aria-label="Pormenor — voltar ao produto">
+          <img src="/assets/pormenor-logo-white.png" alt="Pormenor" width="158" height="79" />
+        </a>
+        <div class="workspace-label"><span class="workspace-mark"><img src="/assets/icons/services-side.png" alt="" aria-hidden="true" /></span><span><b>Central de operação</b><small>Serviços e confiabilidade</small></span><span class="chevron"><img src="/assets/icons/chevron-down.png" alt="" aria-hidden="true" /></span></div>
+        <p class="nav-caption">OBSERVABILIDADE</p>
+        <nav class="nav-list">
+          <button class="nav-item active" data-view="overview"><img class="nav-icon" src="/assets/icons/overview-side.png" alt="" aria-hidden="true" /><span>Visão geral</span><span class="nav-count" id="nav-alert-count">—</span></button>
+          <button class="nav-item" data-view="services"><img class="nav-icon" src="/assets/icons/services-side.png" alt="" aria-hidden="true" /><span>Serviços</span></button>
+          <button class="nav-item" data-view="incidents"><img class="nav-icon" src="/assets/icons/incidents-side.png" alt="" aria-hidden="true" /><span>Incidentes</span><span class="nav-dot" id="nav-incident-dot"></span></button>
+          <button class="nav-item" data-view="events"><img class="nav-icon" src="/assets/icons/events-side.png" alt="" aria-hidden="true" /><span>Eventos</span></button>
+          <button class="nav-item" data-view="slo"><img class="nav-icon" src="/assets/icons/slo-side.png" alt="" aria-hidden="true" /><span>Metas de SLO</span></button>
+        </nav>
+        <div class="side-bottom">
+          
+          <div class="profile-row"><div class="avatar avatar-violet" id="profile-avatar">MC</div><div class="profile-copy"><b id="profile-name">Marina Costa</b><span id="profile-role">Administradora</span></div><button class="icon-button profile-more" id="logout-button" aria-label="Sair do painel" title="Sair"><img class="ui-icon" src="/assets/icons/logout-light.png" alt="" aria-hidden="true" /></button></div>
+        </div>
+      </aside>
+      <div class="mobile-scrim" id="mobile-scrim"></div>
+      <section class="workspace">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button id="mobile-menu" class="icon-button mobile-menu" aria-label="Abrir navegação" aria-controls="sidebar" aria-expanded="false"><img class="ui-icon" src="/assets/icons/menu-light.png" alt="" aria-hidden="true" /></button>
+            <div><div class="breadcrumb"><span>Central</span><span class="crumb-sep">/</span><b id="crumb-page">Visão geral</b></div><h1 id="page-title">Visão geral</h1></div>
+          </div>
+          <div class="topbar-actions">
+            <span class="status-summary"><span class="pulse"></span> Indicadores conectados</span>
+            <button class="icon-button refresh-button" id="refresh-button" aria-label="Atualizar dados" title="Atualizar dados"><img class="ui-icon" src="/assets/icons/refresh-light.png" alt="" aria-hidden="true" /></button>
+            <button class="primary-button" id="scenario-open"><img class="ui-icon button-icon" src="/assets/icons/scenario-light.png" alt="" aria-hidden="true" /> Gerar cenário</button>
+          </div>
+        </header>
+        <div class="filter-strip" aria-label="Filtros da central">
+          <label class="filter-control"><span>Serviço</span><select id="filter-service"><option value="all">Todos os serviços</option></select></label>
+          <label class="filter-control"><span>Ambiente</span><select id="filter-environment"><option value="all">Todos os ambientes</option><option value="production">Produção</option><option value="staging">Staging</option><option value="development">Desenvolvimento</option></select></label>
+          <label class="filter-control" id="severity-filter-wrap"><span>Gravidade</span><select id="filter-severity"><option value="all">Todas as gravidades</option><option value="critical">Crítica</option><option value="warning">Atenção</option><option value="info">Informativa</option></select></label>
+          <label class="filter-control period-control"><span>Período</span><select id="filter-range"><option value="24h">Últimas 24 horas</option><option value="7d" selected>Últimos 7 dias</option><option value="30d">Últimos 30 dias</option></select></label>
+          <span class="filter-updated" id="last-updated">Atualizando…</span>
+        </div>
+        <main id="main-content" class="main-content" tabindex="-1">
+          <div class="loading-state"><div class="loader"></div><span>Carregando indicadores…</span></div>
+        </main>
+        <footer class="site-footer"><span>Ambiente de demonstração: serviços, métricas, cenários e acessos são fictícios; esta aplicação não monitora sistemas reais.</span><span>Desenvolvido por <b>LMX Soluções Digitais/Segundo Almeida</b></span></footer>
+      </section>
+    </div>
+    <div id="modal-root"></div>
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>

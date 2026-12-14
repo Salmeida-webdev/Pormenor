@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR" class="login-document">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#191321" />
+    <meta name="description" content="Acesse a central Pormenor para acompanhar métricas, eventos e incidentes." />
+    <title>Entrar — Pormenor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/public.css" />
+    <script src="/auth.js"></script>
+    <script defer src="/config.js"></script>
+    <script defer src="/public.js"></script>
+  </head>
+  <body class="login-page">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <div class="login-shell">
+      <header class="login-header">
+        <a class="brand-link" href="/" aria-label="Pormenor — página inicial"><img src="/assets/pormenor-logo.png" alt="Pormenor" width="180" height="37" /></a>
+        <a class="back-link" href="/">Voltar ao produto</a>
+      </header>
+      <main class="login-layout" id="conteudo">
+        <section class="login-story" aria-labelledby="login-story-title">
+          <p class="eyebrow"><span class="eyebrow-mark"></span> CENTRAL DE OBSERVABILIDADE</p>
+          <h1 id="login-story-title">A operação, com <em>o contexto que faltava.</em></h1>
+          <p>Acompanhe serviços, leia tendências e mantenha eventos e incidentes conectados em um só lugar.</p>
+          <div class="login-highlights">
+            <div><span class="highlight-icon">⌁</span><span><b>Sinais que conversam</b><small>Métricas, limites e mudanças de estado</small></span></div>
+            <div><span class="highlight-icon">≋</span><span><b>Resposta acompanhável</b><small>Responsáveis, ações e histórico</small></span></div>
+            <div><span class="highlight-icon">◎</span><span><b>Metas por serviço</b><small>Disponibilidade no período escolhido</small></span></div>
+          </div>
+          <div class="login-motif" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><i></i></div>
+        </section>
+        <section class="login-card" aria-labelledby="login-title">
+          <div class="login-card-head"><span class="login-card-mark">P</span><span class="card-overline">ACESSO À CENTRAL</span></div>
+          <h2 id="login-title">Entre na sua conta</h2>
+          <p class="login-intro">Selecione um perfil para preencher os dados de acesso.</p>
+          <div class="login-profile-picker">
+            <p class="login-profile-title">Acessar como</p>
+            <div class="profile-choice-grid" role="group" aria-label="Perfis de acesso">
+              <button class="profile-choice" type="button" data-profile="admin" aria-pressed="false">
+                <span class="profile-choice-icon" aria-hidden="true">A</span>
+                <span class="profile-choice-copy"><strong>Administrador</strong><small>Visão completa</small></span>
+              </button>
+              <button class="profile-choice" type="button" data-profile="operator" aria-pressed="false">
+                <span class="profile-choice-icon" aria-hidden="true">O</span>
+                <span class="profile-choice-copy"><strong>Operação</strong><small>Equipe SRE</small></span>
+              </button>
+              <button class="profile-choice" type="button" data-profile="observer" aria-pressed="false">
+                <span class="profile-choice-icon" aria-hidden="true">V</span>
+                <span class="profile-choice-copy"><strong>Observador</strong><small>Consulta</small></span>
+              </button>
+            </div>
+            <p class="login-profile-hint">Os campos são preenchidos automaticamente e podem ser editados antes do acesso.</p>
+          </div>
+          <form id="login-form" autocomplete="on">
+            <label class="login-field"><span>E-mail</span><input id="login-email" name="email" type="email" placeholder="nome@empresa.com" autocomplete="username" required /></label>
+            <label class="login-field"><span>Senha</span><span class="password-wrap"><input id="login-password" name="password" type="password" placeholder="Digite sua senha" autocomplete="current-password" required /><button class="password-toggle" type="button" id="password-toggle" aria-label="Mostrar senha" aria-pressed="false">Mostrar</button></span></label>
+            <p id="login-feedback" class="login-feedback" role="alert" aria-live="polite" hidden></p>
+            <button class="button-primary login-submit" type="submit">Entrar na central</button>
+          </form>
+          <p class="login-security"><span aria-hidden="true">●</span> A sessão se encerra automaticamente após 8 horas.</p>
+        </section>
+      </main>
+      <footer class="site-footer">
+        <p class="footer-note">Ambiente de demonstração: serviços, métricas, cenários e acessos são fictícios; esta aplicação não monitora sistemas reais.</p>
+        <p class="footer-credit">Desenvolvido por <b>LMX Soluções Digitais/Segundo Almeida</b></p>
+      </footer>
+    </div>
+  </body>
+</html>
